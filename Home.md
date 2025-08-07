@@ -17,8 +17,7 @@ Here you will find all the necessary information about Zaimu, a mobile app devel
 <br>
 
 ### ***Logo***
-![WhatsApp Image 2025-07-25 at 21 11 44_342a62a0](https://github.com/user-attachments/assets/8b950a0f-5cb0-42b8-a243-1a151f30cf44)
-
+<img loading="lazy" src="https://github.com/user-attachments/assets/8b950a0f-5cb0-42b8-a243-1a151f30cf44" heigh=10>
 
 ##
 
