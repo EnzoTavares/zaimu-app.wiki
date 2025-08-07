@@ -5,15 +5,14 @@ Here you will find all the necessary information about Zaimu, a mobile app devel
 ---
 
 ### ***About 💸Zaimu💸***  
-   **Zaimu** is a mobile application for personal financial management. It allows users to record income and expenses, categorize transactions, set monthly goals, and monitor their progress through charts and reports. The goal is to help users manage their finances more effectively with a simple and intuitive interface. We also want to explore 
+- **Zaimu** is a mobile application for personal financial management. It allows users to record income and expenses, categorize transactions, set monthly goals, and monitor their progress through charts and reports. The goal is to help users manage their finances more effectively with a simple and intuitive interface. We also want to explore 
 
 🧑🏻‍💻🧮
 
 <br>
 
 ### ***Why?***
-- Apresente uma motivação para o software desenvolvido: por que você escolheu
-desenvolver este software? 
+- Personal financial control is something that helps people achieve their dreams, goals and build a secure future. Even though this is a really important topic, most people find themselves lost while trying to find a good, secure and simple way to take the reins of their financial life. Combining this with our passion for investments and finances, we decided to develop **Zaimu**.
 
 > A penny saved is a penny earned.
 
