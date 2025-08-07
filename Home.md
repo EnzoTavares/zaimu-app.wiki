@@ -1,6 +1,6 @@
 ### ***Welcome to our Wiki! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">*** 
 
-Here, you will find all the necessary information about Zaimu, a mobile app developed by students from the Federal University of Uberlandia (UFU). 
+Here you will find all the necessary information about Zaimu, a mobile app developed by students from the Federal University of Uberlandia (UFU). 
 
 ---
 
