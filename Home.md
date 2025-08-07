@@ -1,5 +1,4 @@
-## Welcome to our Wiki! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" >
-
+### **_Welcome to our Wiki! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">_** 
 
 Hello there 😃! My name is **Enzo Tavares** and I am currently studying Information Systems at **UFU** (Federal University of Uberlandia).
 <br>
