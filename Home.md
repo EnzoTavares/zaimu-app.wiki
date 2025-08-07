@@ -12,7 +12,9 @@ Here you will find all the necessary information about Zaimu, a mobile app devel
 
 ### ***Why?***
 - Apresente uma motivação para o software desenvolvido: por que você escolheu
-desenvolver este software?   
+desenvolver este software? 
+
+> A penny saved is a penny earned.
 
 <br>
 
