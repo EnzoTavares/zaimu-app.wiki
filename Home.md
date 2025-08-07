@@ -1,8 +1,15 @@
-# Welcome to my profile! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" >
+Welcome to our Wiki! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" >
+
+● Descreva em linhas gerais o que é o sistema e o que ele faz  
+● Apresente uma motivação para o software desenvolvido: por que você escolheu
+desenvolver este software?  
+● (Opcional) Coloque alguns prints das telas do sistema  
+DICA: Crie uma logo para seu sistema e adicione nesta seção. A imagem enriquece a identidade do sistema e a própria documentação.
+
 
 Hello there 😃! My name is **Enzo Tavares** and I am currently studying Information Systems at **UFU** (Federal University of Uberlandia).
 <br>
-### **_About me_**
+### **_About Zaimu_**
 
 🧑🏻‍💻 I have been diving deeper into development, learning HTML, CSS, UX, UI, JS and some backend technologies, aiming to integrate AI into my projects. <br> 
 🧮 I am also interested in learning more about data science and analysis. <br>
