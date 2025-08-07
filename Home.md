@@ -4,32 +4,20 @@ Here, you will find all the necessary information about Zaimu, a mobile app deve
 
 ---
 
-### ***About Zaimu***
-● Descreva em linhas gerais o que é o sistema e o que ele faz  
+### ***About 💸Zaimu💸***  
+- Descreva em linhas gerais o que é o sistema e o que ele faz  
+🧑🏻‍💻🧮
 
-🧑🏻‍💻🧮💸🗂️ 
-
-<br />
 
 ### ***Why?***
 - Apresente uma motivação para o software desenvolvido: por que você escolheu
-desenvolver este software?  
-
-🎯 Dedicated to aligning my IT skills and experience with my company's mission, striving to optimize processes, increase productivity, and ultimately contribute to the overall business success...
-
-<br />
+desenvolver este software?   
 
 ### ***Peek view***
-● (Opcional) Coloque alguns prints das telas do sistema  
-
-
+- (Opcional) Coloque alguns prints das telas do sistema  
 DICA: Crie uma logo para seu sistema e adicione nesta seção. A imagem enriquece a identidade do sistema e a própria documentação.
 
-<br />
-
-### Get in touch!
-
-
+### Get in touch!  
 | Enzo Tavares  | Felipe Cunha | João P. Siquierolli | Marcelo Gonçalves | Pedro H. Carneiro | Samuel Fonseca |
 | :--------:  | :--------: | :--------: | :--------: | :--------: | :--------: |
 |<a href="https://www.linkedin.com/in/enzo-tavares-23set/" target="blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>||||||
