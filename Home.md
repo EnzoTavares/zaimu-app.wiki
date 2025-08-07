@@ -1,4 +1,4 @@
-# Welcome to our Wiki! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" >
+## Welcome to our Wiki! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" >
 
 ● Descreva em linhas gerais o que é o sistema e o que ele faz  
 ● Apresente uma motivação para o software desenvolvido: por que você escolheu
