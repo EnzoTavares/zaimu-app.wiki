@@ -10,7 +10,7 @@ Here you will find all the necessary information about Zaimu, a mobile app devel
 <br>
 
 ### ***Why?***
-- Personal financial control is something that helps people achieve their dreams, goals and build a secure future. Even though this is a really important topic, most people find themselves lost while trying to find a good, secure and simple way to take the reins of their financial life. Combining this with our passion for investments and finances, we have decided to develop **Zaimu**.
+- Personal financial control is something that helps people achieve their dreams, goals and build a secure future. Even though this is a really important topic, most people find themselves lost while trying to find a good, secure and simple way to take the reins of their financial life. Combining this with our passion for investments and finances, we have decided to develop ***Zaimu***.
 
 > A penny saved is a penny earned.
 
